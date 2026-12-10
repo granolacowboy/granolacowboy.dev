@@ -13,6 +13,7 @@
       "hash": "60e561aad5dba9cc4542e0693bccf5013a30cc23658f20a5fba7b8746af7448e",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "1b785e8ee62ee10742af7f0b6a38b4c915c86a427b97c737726f7da0a96fbc6b",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/about/": {
@@ -23,6 +24,7 @@
       "hash": "e2d454d61902b04657657662aeb1b77120167140793a288eab872f2bc0d3a9e8",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "25b6a8970389fb0c9b55255cefa04f7962643350752558416fbb53ea835c91d1",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/archive/": {
@@ -33,6 +35,7 @@
       "hash": "1a6c2721bed4307393a4a527c5605bddcf515f29e7cc1766ac7c78bdd862aace",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "8242ad253491574a946eb6116d60b9b2b05efff431d5964eea839eb0c3446cc9",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/archive/2026/": {
@@ -46,6 +49,7 @@
       "hash": "de571e7213ee73230b2f8415dad78334f36e4b15e4c182877682d34d5e4709f0",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "ec4121f4d05541dfa4743dc52ece826fb48534e6d7bd31d7f5b67f60376ef0d6",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/links/": {
@@ -57,10 +61,11 @@
         "src/content/links/2026-10-07-mhsb-intake-leak-calculator.md",
         "src/content/links/2026-10-07-stars.md"
       ],
-      "hash": "54b411da6ff26867039bf4a16786633552b3db3ee763db4992d73f1a682d3f43",
-      "content_date": "2026-10-08T00:27:34Z",
-      "method": "seeded",
-      "lastmod": "2026-10-08T00:27:34Z"
+      "hash": "7f78bc8e04909f16cafb7d036bd6c1095724a35ce9abe8e7a1d230a2daea4e2d",
+      "content_date": "2026-12-10T00:55:12Z",
+      "method": "hash",
+      "rendered": "b0dbf2a5a009245e7f3e6f986745c6222e198e28c479444b172184b0e70608b6",
+      "lastmod": "2026-12-10T00:55:12Z"
     },
     "/links/2026-10-07-intake-eval-harness/": {
       "sources": [
@@ -70,6 +75,7 @@
       "hash": "287e57194fb911272903fc8c761453d52309c584cdc5a84337442f0d2e87c95e",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "07a98efc18d81f2454d672c44724bb86f4151ded3cc98be9e9df491c7b5fdcf3",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/links/2026-10-07-mhsb-intake-leak-calculator/": {
@@ -80,6 +86,7 @@
       "hash": "3efd76b5915c90b221e813b18f150a4699a4086cdeecae0984ea5799b36508b7",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "5fa6a53b3c6ef181af65cb6dfb011a9b2a8089942cc45432a7d9c0024b58f38d",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/links/2026-10-07-stars/": {
@@ -90,6 +97,7 @@
       "hash": "cfb8cc6582908e4494c741d4dc67ba4f735329d72fe8558d7bbe1efb31c311d8",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "7a85d80bcfbb626feee30e2e1e31828e017a8418ffcfd9607e791be74c0a1087",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/notes/": {
@@ -98,10 +106,11 @@
         "src/components/RiverList.astro",
         "src/lib/river.ts"
       ],
-      "hash": "e4a661374f541b84b6f1420a61401de0e372676738373c27a8725c6d225b19ed",
-      "content_date": "2026-10-07T01:04:57Z",
-      "method": "seeded",
-      "lastmod": "2026-10-07T01:04:57Z"
+      "hash": "4834f3a167ef90bd709c889455f7726acd917d5b594d59195483c6df3b1c6950",
+      "content_date": "2026-12-10T00:55:12Z",
+      "method": "hash",
+      "rendered": "0e8f6cec2c8da28555f492a4899bbf6a58ce51c0dea967c993586157082e9f14",
+      "lastmod": "2026-12-10T00:55:12Z"
     },
     "/projects/": {
       "sources": [
@@ -111,6 +120,7 @@
       "hash": "2c2b3eed2347c4e5d440e79df8ea46aecd2429ecfcb497eed540c1e8bdb2073a",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "c3150bf0f6c8df674e7060941fd0438b8090c85565b1082a777fc68fd1a5f23a",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/projects/intake-safety/": {
@@ -120,6 +130,7 @@
       "hash": "d84991c2aa61d2fc5cb1294fd96cf13758df22969bd58fcaa23a62bc6eb1bc74",
       "content_date": "2026-10-07T07:05:29Z",
       "method": "seeded",
+      "rendered": "4bea357ef578d9c60faaea5af2c1dda8b3974f08293942a24349c5e0a423cebf",
       "lastmod": "2026-10-07T07:05:29Z"
     },
     "/projects/session-benchmark/": {
@@ -132,6 +143,7 @@
       "hash": "7d619df47298c1751fde7ce46073ae32dfdf8e7c041b4d3d705b5574780367d6",
       "content_date": "2026-10-07T07:05:29Z",
       "method": "seeded",
+      "rendered": "db8186021e238f48a2594a58d8d07244fdb1fcfb4c900dbbd9c3d17300ff49a2",
       "lastmod": "2026-10-07T07:05:29Z"
     },
     "/projects/session-benchmark/cases/": {
@@ -145,6 +157,7 @@
       "hash": "8baf6d05a4f8f07f0dcbae466028e85f9156e7dd875bf8164bf7e80e97ba5e67",
       "content_date": "2026-10-07T07:05:29Z",
       "method": "seeded",
+      "rendered": "19bde230a98596017c77a3ffd033eb08fcee97b39bf1360cd8bae774b0351b12",
       "lastmod": "2026-10-07T07:05:29Z"
     },
     "/projects/session-benchmark/failure-atlas/": {
@@ -156,6 +169,7 @@
       "hash": "5cdfac4e4c50649573d2723a0b9b4b27994e4934512a5a9d5caca40036d9148c",
       "content_date": "2026-10-07T07:05:29Z",
       "method": "seeded",
+      "rendered": "fcd629b84339c84dc62ebbba4c0797e73beeb0883c59b3766f46eafe6cfbf885",
       "lastmod": "2026-10-07T07:05:29Z"
     },
     "/projects/session-benchmark/registry/": {
@@ -167,6 +181,7 @@
       "hash": "12afd4e07fc93294bad4ddadcecfc05727374cd13fbe5bb0ddf10256d35e89ef",
       "content_date": "2026-10-07T07:05:29Z",
       "method": "seeded",
+      "rendered": "76c06e8622c72246613e152cf9b55d5be649fc71063bedba87b53a25c27afb22",
       "lastmod": "2026-10-07T07:05:29Z"
     },
     "/quotes/": {
@@ -175,20 +190,22 @@
         "src/components/RiverList.astro",
         "src/lib/river.ts"
       ],
-      "hash": "9c38f77d79d64bcc5a574aa1198d6851f525e9b1bd7154596edb89ccb33192f8",
-      "content_date": "2026-10-07T01:04:57Z",
-      "method": "seeded",
-      "lastmod": "2026-10-07T01:04:57Z"
+      "hash": "1fc7ad7eca4aa9bb2af9f9d74e3c447f4873b044c5fdafe3fcd137ff9ee7cf7f",
+      "content_date": "2026-12-10T00:55:12Z",
+      "method": "hash",
+      "rendered": "bc0cbc82ec04cc3a9717af29b84c36f4d95467e854c9061225c49602b1a91196",
+      "lastmod": "2026-12-10T00:55:12Z"
     },
     "/tags/": {
       "sources": [
         "src/pages/tags/index.astro",
         "src/lib/river.ts"
       ],
-      "hash": "c9b7c19a287f1452d14a604e66ba95c1f957dfca2abf8a0f8a044122c8904b16",
-      "content_date": "2026-10-07T01:04:57Z",
-      "method": "seeded",
-      "lastmod": "2026-10-07T01:04:57Z"
+      "hash": "e3bd7fa3e2ded68c1aa12367d7211bfd44148080e042ee950ace1e88aec10f0e",
+      "content_date": "2026-12-10T00:55:12Z",
+      "method": "hash",
+      "rendered": "e804a9ac55dac21c24776e04abc0dfde12f0b972d7bef273deb5b911adeaa8f6",
+      "lastmod": "2026-12-10T00:55:12Z"
     },
     "/tags/deterministic/": {
       "sources": [
@@ -198,6 +215,7 @@
       "hash": "41566f7b06b95028e166c829a63dd78f5d0b4842bc68e58a014f871f36e80030",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "5e6250e1dd2b948b57c5e6f6dfa6747d86269164318fc23debc1cee8758ec516",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/tags/evals/": {
@@ -209,6 +227,7 @@
       "hash": "d0db1c4372774208845ab7642a9a30fb9520db58151432155bfba038f6c32075",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "910c0d0b978722a7235f5f7f8e5fe6e3c8552ebbb84aa28a76969909d349150e",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tags/intake/": {
@@ -220,6 +239,7 @@
       "hash": "f63c91b6792488e4213591e9baef56b39b17769a2c5d221a10b507cc04169d17",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "eb23a17d4be5c8c368e3ca340f1f69b180096d9443f829bc4a110097fc5a383d",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tags/legal-tech/": {
@@ -231,6 +251,7 @@
       "hash": "f63c91b6792488e4213591e9baef56b39b17769a2c5d221a10b507cc04169d17",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "eb85c7f9d15e9ee683bb2cf50573644a21307991c7520c6288f3116eb169a0ea",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tags/mcp/": {
@@ -242,6 +263,7 @@
       "hash": "d0db1c4372774208845ab7642a9a30fb9520db58151432155bfba038f6c32075",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "b8ce5f5c4560569b79e647833a14a76e91c49844ad0014ed84e18c653d12bafb",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tags/open-source/": {
@@ -253,6 +275,7 @@
       "hash": "dcde7f9f1ccf057ad9a3a4eb3550ecbed28058d7ac3b9cd1e49de24ecf628314",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "e24f81f56e0ffa90c12defe7aa15926c9b1180a86d167287171b1c17849afad0",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tags/tools/": {
@@ -264,6 +287,7 @@
       "hash": "aeaac47b81eaae93995ee1e7abc73106e7cd693743fc4eabffb60d0abd8a24cf",
       "content_date": "2026-10-08T00:27:34Z",
       "method": "seeded",
+      "rendered": "e888d45a184eeb25fcfd7c313025f82cf086cfbad8aa5a612eda4cdebaae42dc",
       "lastmod": "2026-10-08T00:27:34Z"
     },
     "/tils/": {
@@ -272,10 +296,11 @@
         "src/components/RiverList.astro",
         "src/lib/river.ts"
       ],
-      "hash": "57200edf3ae15583a4c069d6dbe9f07d3df441afb2fd0cc8ba039b47e738df76",
-      "content_date": "2026-10-07T01:04:57Z",
-      "method": "seeded",
-      "lastmod": "2026-10-07T01:04:57Z"
+      "hash": "2e2948c7d0ec50c393909630ca56c85136061c4bb22837bff768b20ed5055243",
+      "content_date": "2026-12-10T00:55:12Z",
+      "method": "hash",
+      "rendered": "ee0f8eb0c0753bbb5c6aa163bf606c8fd76e1245d5e4bbd4c3c32da56a4b45ef",
+      "lastmod": "2026-12-10T00:55:12Z"
     },
     "/writing/": {
       "sources": [
@@ -286,6 +311,7 @@
       "hash": "fbe828a5cdd242f8643ebe7827171a2e33a89a278e42c05bf1653a916d3652c7",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "ff65198bc9798cff9970dcc67e05559aac17c84be365b184568ec35c94132b1d",
       "lastmod": "2026-10-07T01:04:57Z"
     },
     "/writing/post-2-intake-anatomy/": {
@@ -296,6 +322,7 @@
       "hash": "54f8010e46ed66fe0eaa38281e98ea8e755229d3391a3eba2d783f8dd0eee611",
       "content_date": "2026-10-07T01:04:57Z",
       "method": "seeded",
+      "rendered": "db1d8437e0eb86ccf20e37fdf22e50f802ff5f22f7db7fea9288281a93256d32",
       "lastmod": "2026-10-07T01:04:57Z"
     }
   }
