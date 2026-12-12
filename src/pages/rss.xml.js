@@ -27,7 +27,7 @@ export async function GET(context) {
       title: item.title,
       link: item.href,
       pubDate: item.pubDate,
-      description: item.entry.data.description ?? `${TYPE_LABEL[item.type]} by Rich Berman`,
+      description: item.entry.data.description ?? `${TYPE_LABEL[item.type]} by Richard Berman`,
       content,
       categories: item.tags,
     });
@@ -40,6 +40,6 @@ export async function GET(context) {
     items,
     customData:
       '<language>en-us</language>' +
-      '<copyright>Written by Rich Berman. Posts edited with AI assistance are marked.</copyright>',
+      '<copyright>Written by Richard Berman. Posts edited with AI assistance are marked.</copyright>',
   });
 }
