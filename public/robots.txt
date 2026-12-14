@@ -1,10 +1,6 @@
 # robots.txt for granolacowboy.dev
-# Generated from mhsb-web-portfolio-ops docs/search/robots.template.txt (D11, task S1).
-# Crawl and training policy SD1 (default allow): every documented search, answer and
-# training crawler is allowed. A crawler with its own group ignores the * group
-# (RFC 9309), so every group repeats every Disallow line the site carries.
-# Tokens: search pack facts F15 to F18, F5 (Google-Extended), Googlebot and bingbot,
-# and the five F19 tokens whose vendor pages were opened on 2026-11-02.
+# Search, answer and training crawlers are allowed. A crawler with its own group ignores
+# the * group (RFC 9309), so each group repeats every rule the site carries.
 
 User-agent: *
 Allow: /

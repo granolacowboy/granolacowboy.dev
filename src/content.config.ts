@@ -13,7 +13,6 @@ import { z } from 'astro/zod'; // v6: NOT from 'astro:content'
 //   human           - Rich wrote it start to finish; AI did not draft or originate it.
 //   human-ai-edited - Rich originated the ideas, notes, and words; AI only edited
 //                     or formatted (the ceiling of AI involvement).
-// See AGENTS.md and the no-ai-authored-posts policy.
 const provenance = z.enum(['human', 'human-ai-edited']);
 
 // Free-form tags, normalized to a URL-safe lowercase slug and de-duplicated so
