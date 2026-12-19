@@ -2,12 +2,9 @@ import type { APIRoute } from 'astro';
 import {
   ARTIFACT_NAME,
   ARTIFACT_REPO_URL,
-  GITHUB_URL,
-  GITLAB_URL,
   HANDLE,
-  HUGGINGFACE_URL,
-  KAGGLE_URL,
   PERSON_NAME,
+  PROFILES,
   SITE_DESCRIPTION,
   SITE_URL,
 } from '../site.config';
@@ -45,10 +42,7 @@ ${writing}
 - [Session Benchmark v0](${SITE_URL}/projects/session-benchmark/): A public, client-scrubbed benchmark that tests whether an agent preserves constraints, privacy boundaries, evidence, and next steps across messy, long-running context.
 
 ## Profiles
-- [GitHub](${GITHUB_URL})
-- [Hugging Face](${HUGGINGFACE_URL})
-- [GitLab](${GITLAB_URL})
-- [Kaggle](${KAGGLE_URL})
+${PROFILES.map((profile) => `- [${profile.label}](${profile.href})`).join('\n')}
 
 ## Family
 - [MHSB Solutions](https://www.mhsbsolutions.com/): Implementation, automation, and support for the systems law firms run on, with partner depth in Clio, MyCase, and Lawmatics.
