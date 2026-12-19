@@ -10,9 +10,10 @@ import sourceSerifWoff2 from '@fontsource-variable/source-serif-4/files/source-s
 import jetbrainsMonoWoff2 from '@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2?url';
 import '../styles/tokens.css';
 import '../styles/global.css';
-import { getRiver, getTagCounts } from '../lib/river';
 import {
   GITHUB_URL,
+  LINKEDIN_URL,
+  PROFILES,
   HANDLE,
   SITE_DESCRIPTION,
   SITE_TITLE,
@@ -52,36 +53,16 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImageURL = new URL('/og.png', Astro.site);
 const ogImageAlt = `${PERSON_CANONICAL_NAME} · granolacowboy.dev`;
 
-// Nav surfaces a short-form type only once it has a published entry, and Tags
-// only once something is tagged, so empty collections never advertise emptiness.
-const river = await getRiver();
-const hasType = (t: string) => river.some((i) => i.type === t);
-const hasTags = (await getTagCounts()).length > 0;
+// Main nav is kept to three items. Short-form types, tags and the archive stay
+// published and are reached from /writing/.
 const navItems = [
   { href: '/writing/', label: 'Writing' },
-  ...(hasType('link') ? [{ href: '/links/', label: 'Links' }] : []),
-  ...(hasType('til') ? [{ href: '/tils/', label: 'TILs' }] : []),
-  ...(hasType('note') ? [{ href: '/notes/', label: 'Notes' }] : []),
-  ...(hasType('quote') ? [{ href: '/quotes/', label: 'Quotes' }] : []),
-  ...(hasTags ? [{ href: '/tags/', label: 'Tags' }] : []),
   { href: '/projects/', label: 'Projects' },
   { href: '/about/', label: 'About' },
 ];
 
-// MHSB Solutions portfolio. Plain URLs, NO UTM params (entity-canon.json
-// familyLinkList). This site (granolacowboy.dev) is excluded as the current
-// origin. Rendered in this site's OWN tokens, never MHSB cream.
-const familyLinks = [
-  { href: 'https://www.mhsbsolutions.com/', label: 'MHSB Solutions' },
-  { href: 'https://efficient.esq', label: 'EfficientEsq' },
-  { href: 'https://lexlabsystems.com', label: 'LexLab Systems' },
-  { href: 'https://legalai.help', label: 'legalai.help' },
-  { href: 'https://legalaicompliance.help', label: 'legalaicompliance.help' },
-  {
-    href: 'https://mhsbai.github.io/llm-security-for-law-firms/',
-    label: 'LLM Security for Law Firms',
-  },
-];
+// Footer work link. Plain URL, no UTM params (entity-canon.json familyLinkList).
+const familyLinks = [{ href: 'https://www.mhsbsolutions.com/', label: 'MHSB Solutions' }];
 const { pathname } = Astro.url;
 const isCurrent = (href: string) =>
   pathname === href || pathname === href.slice(0, -1) || pathname.startsWith(href);
@@ -151,6 +132,7 @@ const identityGraph = {
       title={SITE_TITLE}
       href={new URL('rss.xml', Astro.site)}
     />
+    {PROFILES.map((profile) => <link rel="me" href={profile.href} />)}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <title>{pageTitle}</title>
@@ -185,8 +167,8 @@ const identityGraph = {
       <slot />
     </main>
     <footer class="site-footer">
-      <nav class="container footer-family" aria-label="MHSB Solutions portfolio">
-        <span class="footer-family-label">Portfolio</span>
+      <nav class="container footer-family" aria-label="Work">
+        <span class="footer-family-label">Work</span>
         <ul>
           {
             familyLinks.map((item) => (
@@ -201,7 +183,7 @@ const identityGraph = {
         {/* Uppercase presentation comes from CSS text-transform; markup
             keeps the handle in its exact lowercase form. */}
         <p>© {new Date().getFullYear()} · {HANDLE}.dev</p>
-        <p><a href={GITHUB_URL}>GitHub</a> · <a href="/rss.xml">RSS</a></p>
+        <p><a href={LINKEDIN_URL}>LinkedIn</a> · <a href={GITHUB_URL}>GitHub</a> · <a href="/rss.xml">RSS</a></p>
       </div>
       {/* Site-wide authorship colophon. Its presence is enforced by
           scripts/verify-build.mjs (the no-purely-AI-posts policy); posts edited

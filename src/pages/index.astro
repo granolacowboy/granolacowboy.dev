@@ -2,33 +2,27 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import RiverList from '../components/RiverList.astro';
 import { getRiver } from '../lib/river';
-import { ARTIFACT_NAME, ARTIFACT_REPO_URL, ARTIFACT_WRITEUP_PATH } from '../site.config';
+import { ARTIFACT_NAME, ARTIFACT_REPO_URL, ARTIFACT_WRITEUP_PATH, EMAIL_URL, PROFILES } from '../site.config';
 
 // The river: the merged, reverse-chronological stream across every entry type.
-const recent = (await getRiver()).slice(0, 20);
+const recent = (await getRiver()).slice(0, 5);
 ---
 
 <BaseLayout>
   <section class="hero" aria-labelledby="hero-heading">
-    {/* Positioning stub (2026-09-27): a factual hero for the personal weblog.
-        Rich to replace the headline and lede with his own voice. Do not ghost-write it. */}
+    {/* Lede is the tagline Rich published on his GitHub profile. Replace with his own words when he writes them. */}
     <h1 id="hero-heading" class="display-xl">Richard Berman</h1>
     <p class="lede">
-      My personal site: the things I build, and notes on building them. I work mostly with law firms
-      through MHSB Solutions.
+      Legal technology consultant and systems builder focused on reliable automation for law firms.
     </p>
-  </section>
-
-  <section class="home-section" aria-labelledby="river-heading">
-    <h2 id="river-heading">Recent</h2>
-    <RiverList
-      items={recent}
-      empty="Nothing posted yet. Writing, links, and notes will appear here."
-    />
-    <p class="metadata">
-      <a href="/writing/">All writing</a>
-      {' · '}<a href="/tags/">Tags</a>
-      {' · '}<a href="/rss.xml">RSS</a>
+    <p class="metadata profile-links">
+      {PROFILES.map((profile, i) => (
+        <>
+          {i > 0 && ' · '}
+          <a href={profile.href} rel="me">{profile.label}</a>
+        </>
+      ))}
+      {' · '}<a href={EMAIL_URL}>Email</a>
     </p>
   </section>
 
@@ -71,5 +65,17 @@ const recent = (await getRiver()).slice(0, 20);
       </ul>
       <p><a href="/projects/session-benchmark/">Explore the benchmark</a></p>
     </article>
+  </section>
+
+  <section class="home-section" aria-labelledby="river-heading">
+    <h2 id="river-heading">Writing</h2>
+    <RiverList
+      items={recent}
+      empty="Nothing posted yet."
+    />
+    <p class="metadata">
+      <a href="/writing/">All writing</a>
+      {' · '}<a href="/rss.xml">RSS</a>
+    </p>
   </section>
 </BaseLayout>

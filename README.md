@@ -2,7 +2,7 @@
 
 Source for **[granolacowboy.dev](https://granolacowboy.dev)**, the personal site and weblog of
 [Richard Berman](https://github.com/granolacowboy): his writing, projects, and notes, including the
-Session Benchmark research artifact. MHSB Solutions is context, not the frame.
+Session Benchmark research artifact. MHSB Solutions is context, not the frame. The main nav is Writing, Projects and About; profile links come from `PROFILES` in `src/site.config.ts`.
 
 **Stack:** [Astro 7](https://astro.build) with static output (no client-side framework, no
 adapter), deployed on [Vercel](https://vercel.com/): a static `dist/`, auto-deployed from the
