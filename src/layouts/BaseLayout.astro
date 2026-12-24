@@ -61,8 +61,14 @@ const navItems = [
   { href: '/about/', label: 'About' },
 ];
 
-// Footer work link. Plain URL, no UTM params (entity-canon.json familyLinkList).
-const familyLinks = [{ href: 'https://www.mhsbsolutions.com/', label: 'MHSB Solutions' }];
+// Footer work link, tagged for referral attribution. llms.txt keeps the plain URL
+// (entity-canon.json familyLinkList).
+const familyLinks = [
+  {
+    href: 'https://www.mhsbsolutions.com/?utm_source=granolacowboy.dev&utm_medium=referral&utm_campaign=personal-profile',
+    label: 'MHSB Solutions',
+  },
+];
 const { pathname } = Astro.url;
 const isCurrent = (href: string) =>
   pathname === href || pathname === href.slice(0, -1) || pathname.startsWith(href);
