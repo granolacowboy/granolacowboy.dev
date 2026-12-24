@@ -227,7 +227,6 @@ const publicSourceFiles = [
   ...(await walk(path.join(root, 'src'))),
   ...(await walk(path.join(root, 'public'))),
   path.join(root, 'README.md'),
-  path.join(root, 'AGENTS.md'),
 ].filter((file) => textExtensions.has(path.extname(file).toLowerCase()));
 const identityVariantPattern = /Granola\s+Cowboy|Granolacowboy|GRANOLACOWBOY/g;
 const identityVariantFiles = [];
@@ -725,15 +724,15 @@ check(!JSON.stringify(vercelConfig).toLowerCase().includes('noindex'), 'vercel.j
 const packageJson = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
 check(!Object.keys({ ...packageJson.dependencies, ...packageJson.devDependencies }).some((name) => name === '@astrojs/vercel'), 'static Astro build has no Vercel server adapter');
 
-// Documentation freshness: every "Astro <N>" mention in README.md and AGENTS.md must match
+// Documentation freshness: every "Astro <N>" mention in README.md must match
 // the astro major in package.json, so a framework upgrade cannot leave the docs stale (the
 // drift that caused the 2026-09-25 stale-base incident). Narrow on purpose (framework major
-// only) to avoid false positives; broader doc/reality sync is a convention (see AGENTS.md).
+// only) to avoid false positives.
 const astroSpec = packageJson.dependencies?.astro ?? packageJson.devDependencies?.astro ?? '';
 const astroMajor = astroSpec.match(/(\d+)/)?.[1];
 check(Boolean(astroMajor), `package.json declares an astro version (found "${astroSpec}")`);
 if (astroMajor) {
-  for (const docName of ['README.md', 'AGENTS.md']) {
+  for (const docName of ['README.md']) {
     const doc = await readFile(path.join(root, docName), 'utf8');
     const stale = [...new Set([...doc.matchAll(/\bAstro\s+(\d+)\b/g)].map((m) => m[1]).filter((v) => v !== astroMajor))];
     check(stale.length === 0, `${docName} states Astro ${astroMajor} to match package.json${stale.length ? ` (stale: Astro ${stale.join(', ')})` : ''}`);
